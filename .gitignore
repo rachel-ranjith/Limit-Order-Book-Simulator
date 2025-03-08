@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Pytest
+.pytest_cache/
+.benchmarks/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Project
+benchmarks/profiles/
+*.loglob_v1/
+data/sample/*.csv
